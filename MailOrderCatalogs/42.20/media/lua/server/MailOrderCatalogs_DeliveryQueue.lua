@@ -128,6 +128,18 @@ function DeliveryQueue.spawnItem(x, y, z, itemFullType)
     return true
 end
 
+function DeliveryQueue.spawnChristmasItem(x, y, z, itemFullType)
+    if not DeliveryQueue.spawnItem(x, y, z, itemFullType) then
+        return false
+    end
+
+    if itemFullType == "Base.ChristmasCoal" then
+        sendClientCommand("MailOrderCatalogs", "SpawnSantaZombie", { x=x, y=y, z=z })
+    end
+
+    return true
+end
+
 function DeliveryQueue.spawnItems(x, y, z, itemFullType, amount)
     local square = getCell():getGridSquare(x, y, z)
     if not square then return false end
@@ -268,11 +280,13 @@ local function processQueue()
                 local x, y, z = key:match("(%d+)_(%d+)_(%d+)")
                 x, y, z = tonumber(x), tonumber(y), tonumber(z)
                 if entry.refund then
-                    DeliveryQueue.spawnItems(x, y, z, "Base.Money", entry.refund)
-                    table.remove(list, i)
+                    if DeliveryQueue.spawnItems(x, y, z, "Base.Money", entry.refund) then
+                        table.remove(list, i)
+                    end
                 else
-                    DeliveryQueue.spawnItem(x, y, z, entry.item)
-                    table.remove(list, i)
+                    if DeliveryQueue.spawnChristmasItem(x, y, z, entry.item) then
+                        table.remove(list, i)
+                    end
                 end
             end
         end

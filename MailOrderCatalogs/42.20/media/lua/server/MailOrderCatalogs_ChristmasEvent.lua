@@ -2,6 +2,30 @@
 local MailOrderCatalogs_Utils = require("MailOrderCatalogs_Utils")
 local MailOrderCatalogs_DeliveryQueue = require("MailOrderCatalogs_DeliveryQueue")
 
+local function spawnSantaZombieAt(x, y, z)
+    if ZombRand(100) >= 25 then
+        print("[MailOrderCatalogs] General: Undead Santa was not spawned this time, lucky you!")
+        return
+    end
+
+    local offsetX = ZombRand(-2, 3)
+    local offsetY = ZombRand(-2, 3)
+    local spawnX = x + offsetX
+    local spawnY = y + offsetY
+    local spawnZ = z or 0
+
+    addZombiesInOutfit(
+        spawnX,  -- x
+        spawnY,  -- y
+        spawnZ,  -- z
+        1,       -- # of zombies
+        "Santa", -- outfit
+        0.0      -- female chance
+    )
+
+    print(string.format("[MailOrderCatalogs] General: Spawning Undead Santa near delivery at (%d, %d, %d)", spawnX, spawnY, spawnZ))
+end
+
 local function spawnChristmasReward(x, y, z, player, forceQueued)
     if SandboxVars.MailOrderCatalogs and SandboxVars.MailOrderCatalogs.EnableChristmasEvent == false then
         return
@@ -17,7 +41,7 @@ local function spawnChristmasReward(x, y, z, player, forceQueued)
     local modData = player:getModData()
 
     if not modData.lastPurchaseAmount then
-        print("[MailOrderCatalogs] General: No last purchase history; skipping refund.")
+        print("[MailOrderCatalogs] General: No last purchase history; skipping refund")
         modData.lastPurchaseAmount = 0
     end
 
@@ -75,7 +99,7 @@ local function spawnChristmasReward(x, y, z, player, forceQueued)
         end
     else
         if not shouldQueue then
-            MailOrderCatalogs_DeliveryQueue.spawnItem(x, y, z, "Base.ChristmasCoal")
+            MailOrderCatalogs_DeliveryQueue.spawnChristmasItem(x, y, z, "Base.ChristmasCoal")
         else
             MailOrderCatalogs_DeliveryQueue.addChristmasItem(x, y, z, "Base.ChristmasCoal", deliveryTime)
         end
@@ -83,9 +107,12 @@ local function spawnChristmasReward(x, y, z, player, forceQueued)
 end
 
 Events.OnClientCommand.Add(function(module, command, player, args)
-    if module == "MailOrderCatalogs" and command == "SpawnChristmasEvent" then
-        if args and args.x and args.y and args.z then
-            spawnChristmasReward(args.x, args.y, args.z, player, args.forceQueued)
-        end
+    if module ~= "MailOrderCatalogs" then return end
+    if not args or not args.x or not args.y or not args.z then return end
+
+    if command == "SpawnChristmasEvent" then
+        spawnChristmasReward(args.x, args.y, args.z, player, args.forceQueued)
+    elseif command == "SpawnSantaZombie" then
+        spawnSantaZombieAt(args.x, args.y, args.z)
     end
 end)

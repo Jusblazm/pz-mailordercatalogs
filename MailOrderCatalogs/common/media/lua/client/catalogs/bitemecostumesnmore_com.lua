@@ -154,5 +154,15 @@ return {
             price = 4,
             description = getText("UI_MailOrderCatalogs_ItemDescription_RubberSpider"),
         },
+        {
+            name = "Base.Nightstick",
+            price = 35,
+            description = getText("UI_MailOrderCatalogs_ItemDescription_Nightstick"),
+        },
+        {
+            name = "Base.Broom_Twig",
+            price = 8,
+            description = getText("UI_MailOrderCatalogs_ItemDescription_Broom_Twig"),
+        }
     }
 }
