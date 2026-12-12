@@ -66,33 +66,33 @@ return {
 <!-- AUTO-GENERATED-TABLE:START -->
 | Language                | Progress      | Completed | Status        |
 |-------------------------|---------------|-----------|---------------|
-| 🇺🇸 English              | ██████████ 100% | 872/872     | ✅ Done      |
-| 🇦🇷 Argentina            | ░░░░░░░░░░ 0% | 0/872     | ❌ Not Started |
-| 🏴 Catalan             | ░░░░░░░░░░ 0% | 0/872     | ❌ Not Started |
-| 🇹🇼 Traditional Chinese  | █░░░░░░░░░ 15% | 128/872     | 🔃 In Progress |
-| 🇨🇳 Simplified Chinese   | █░░░░░░░░░ 15% | 128/872     | 🔃 In Progress |
-| 🇨🇿 Czech                | ░░░░░░░░░░ 0% | 0/872     | ❌ Not Started |
-| 🇩🇰 Danish               | ░░░░░░░░░░ 0% | 0/872     | ❌ Not Started |
-| 🇩🇪 German               | █░░░░░░░░░ 15% | 128/872     | 🔃 In Progress |
-| 🇪🇸 Spanish              | █░░░░░░░░░ 15% | 128/872     | 🔃 In Progress |
-| 🇫🇮 Finnish              | ░░░░░░░░░░ 0% | 0/872     | ❌ Not Started |
-| 🇫🇷 French               | ░░░░░░░░░░ 0% | 0/872     | ❌ Not Started |
-| 🇭🇺 Hungarian            | ░░░░░░░░░░ 0% | 0/872     | ❌ Not Started |
-| 🇮🇩 Indonesian           | ░░░░░░░░░░ 0% | 0/872     | ❌ Not Started |
-| 🇮🇹 Italian              | █░░░░░░░░░ 15% | 128/872     | 🔃 In Progress |
-| 🇯🇵 Japanese             | █░░░░░░░░░ 15% | 128/872     | 🔃 In Progress |
-| 🇰🇷 Korean               | ███░░░░░░░ 26% | 225/872     | 🔃 In Progress |
-| 🇳🇱 Dutch                | █░░░░░░░░░ 15% | 128/872     | 🔃 In Progress |
-| 🇳🇴 Norwegian            | ░░░░░░░░░░ 0% | 0/872     | ❌ Not Started |
-| 🇵🇭 Filipino             | ░░░░░░░░░░ 0% | 0/872     | ❌ Not Started |
-| 🇵🇱 Polish               | ░░░░░░░░░░ 0% | 0/872     | ❌ Not Started |
-| 🇵🇹 Portuguese           | █░░░░░░░░░ 15% | 128/872     | 🔃 In Progress |
-| 🇧🇷 Brazilian Portuguese | █░░░░░░░░░ 15% | 128/872     | 🔃 In Progress |
-| 🇷🇴 Romanian             | ░░░░░░░░░░ 0% | 0/872     | ❌ Not Started |
-| 🇷🇺 Russian              | ██████░░░░ 58% | 509/872     | 🔃 In Progress |
-| 🇹🇭 Thai                 | ░░░░░░░░░░ 0% | 0/872     | ❌ Not Started |
-| 🇹🇷 Turkish              | ░░░░░░░░░░ 0% | 0/872     | ❌ Not Started |
-| 🇺🇦 Ukrainian            | ██████░░░░ 58% | 509/872     | 🔃 In Progress |
+| 🇺🇸 English              | ██████████ 100% | 992/992     | ✅ Done      |
+| 🇦🇷 Argentina            | ░░░░░░░░░░ 0% | 0/992     | ❌ Not Started |
+| 🏴 Catalan             | ░░░░░░░░░░ 0% | 0/992     | ❌ Not Started |
+| 🇹🇼 Traditional Chinese  | █░░░░░░░░░ 13% | 128/992     | 🔃 In Progress |
+| 🇨🇳 Simplified Chinese   | █░░░░░░░░░ 13% | 128/992     | 🔃 In Progress |
+| 🇨🇿 Czech                | ░░░░░░░░░░ 0% | 0/992     | ❌ Not Started |
+| 🇩🇰 Danish               | ░░░░░░░░░░ 0% | 0/992     | ❌ Not Started |
+| 🇩🇪 German               | █░░░░░░░░░ 13% | 128/992     | 🔃 In Progress |
+| 🇪🇸 Spanish              | █░░░░░░░░░ 13% | 128/992     | 🔃 In Progress |
+| 🇫🇮 Finnish              | ░░░░░░░░░░ 0% | 0/992     | ❌ Not Started |
+| 🇫🇷 French               | ░░░░░░░░░░ 0% | 0/992     | ❌ Not Started |
+| 🇭🇺 Hungarian            | ░░░░░░░░░░ 0% | 0/992     | ❌ Not Started |
+| 🇮🇩 Indonesian           | ░░░░░░░░░░ 0% | 0/992     | ❌ Not Started |
+| 🇮🇹 Italian              | █░░░░░░░░░ 13% | 128/992     | 🔃 In Progress |
+| 🇯🇵 Japanese             | █░░░░░░░░░ 13% | 128/992     | 🔃 In Progress |
+| 🇰🇷 Korean               | ██░░░░░░░░ 23% | 225/992     | 🔃 In Progress |
+| 🇳🇱 Dutch                | █░░░░░░░░░ 13% | 128/992     | 🔃 In Progress |
+| 🇳🇴 Norwegian            | ░░░░░░░░░░ 0% | 0/992     | ❌ Not Started |
+| 🇵🇭 Filipino             | ░░░░░░░░░░ 0% | 0/992     | ❌ Not Started |
+| 🇵🇱 Polish               | ░░░░░░░░░░ 0% | 0/992     | ❌ Not Started |
+| 🇵🇹 Portuguese           | █░░░░░░░░░ 13% | 128/992     | 🔃 In Progress |
+| 🇧🇷 Brazilian Portuguese | █░░░░░░░░░ 13% | 128/992     | 🔃 In Progress |
+| 🇷🇴 Romanian             | ░░░░░░░░░░ 0% | 0/992     | ❌ Not Started |
+| 🇷🇺 Russian              | █████░░░░░ 51% | 509/992     | 🔃 In Progress |
+| 🇹🇭 Thai                 | ░░░░░░░░░░ 0% | 0/992     | ❌ Not Started |
+| 🇹🇷 Turkish              | ░░░░░░░░░░ 0% | 0/992     | ❌ Not Started |
+| 🇺🇦 Ukrainian            | █████░░░░░ 51% | 509/992     | 🔃 In Progress |
 <!-- AUTO-GENERATED-TABLE:END -->
 
 ### Translation Notice
