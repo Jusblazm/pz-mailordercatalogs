@@ -1,14 +1,6 @@
 -- ExampleCatalogMod_CatalogsLoader
-local gameVersion = getCore():getVersionNumber()
-local MailOrderCatalogs = nil
 
-if gameVersion and tonumber(gameVersion) >= 42 then
-    MailOrderCatalogs = "\\JusMailOrderCatalogs"
-else
-    MailOrderCatalogs = "JusMailOrderCatalogs"
-end
-
-if getActivatedMods():contains(MailOrderCatalogs) then
+if getActivatedMods():contains("JusMailOrderCatalogs") then
     local registrar = require("MailOrderCatalogs_CatalogRegistrar")
 
     local function registerCatalogs()
