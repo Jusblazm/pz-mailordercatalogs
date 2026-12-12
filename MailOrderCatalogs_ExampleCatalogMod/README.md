@@ -32,8 +32,8 @@ The example mod includes the following files to guide you:
 - `siteone_net.lua` - Example website 1
 - `sitetwo_com.lua` - Example website 2
 - `ExampleCatalogMod_CatalogsLoader.lua` - Loader file
-- `ItemName_EN.txt` - Example item name localization
-- `UI_EN.txt` - Example UI text localization
+- `ItemName.json` - Example item name localization
+- `UI.json` - Example UI text localization
 - `items_examplemodcatalogs.txt` - Example catalog items
 - `ExampleCatalogMod_Distributions.lua` - Template distributions file
 - `mod.info` - Includes necessary requires and versioning
