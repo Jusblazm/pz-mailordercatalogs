@@ -3,6 +3,7 @@
 --[[
     this site is set up without translation in mind.
     siteone_net is set up with translation in mind.
+    price = nil is also valid to show an item as out of stock.
 ]]
 
 return {
