@@ -13,6 +13,16 @@ return {
             name = "Base.HanukkahGelt",
             price = 1,
             description = getText("UI_MailOrderCatalogs_ItemDescription_HanukkahGelt"),
+        },
+        {
+            name = "Base.Candle",
+            price = 2,
+            description = getText("UI_MailOrderCatalogs_ItemDescription_Candle"),
+        },
+        {
+            name = "Base.CandleBox",
+            price = 10,
+            description = getText("UI_MailOrderCatalogs_ItemDescription_CandleBox"),
         }
     }
 }

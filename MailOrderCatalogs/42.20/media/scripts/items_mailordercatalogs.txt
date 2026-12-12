@@ -203,6 +203,20 @@ module Base
 		OnCreate			= SpecialLootSpawns.OnCreateCatalog,
 	}
 
+    item CallysGiftsCatalog1
+	{
+		DisplayCategory     = Literature,
+		ItemType            = base:literature,
+		Weight              = 0.5,
+		Icon                = Magazine,
+		BoredomChange       = -10,
+		StressChange        = -10,
+		StaticModel         = Magazine,
+		WorldStaticModel    = MagazineGround,
+		Tags                = base:magazine,
+		OnCreate			= SpecialLootSpawns.OnCreateCatalog,
+	}
+
     item CarFixationCatalog1
 	{
 		DisplayCategory     = Literature,
@@ -357,6 +371,34 @@ module Base
 		OnCreate			= SpecialLootSpawns.OnCreateCatalog,
 	}
 
+	item GigaMartCatalog2
+	{
+		DisplayCategory     = Literature,
+		ItemType            = base:literature,
+		Weight              = 0.5,
+		Icon                = Magazine,
+		BoredomChange       = -10,
+		StressChange        = -10,
+		StaticModel         = Magazine,
+		WorldStaticModel    = MagazineGround,
+		Tags                = base:magazine,
+		OnCreate			= SpecialLootSpawns.OnCreateCatalog,
+	}
+
+	item GigaMartCatalog3
+	{
+		DisplayCategory     = Literature,
+		ItemType            = base:literature,
+		Weight              = 0.5,
+		Icon                = Magazine,
+		BoredomChange       = -10,
+		StressChange        = -10,
+		StaticModel         = Magazine,
+		WorldStaticModel    = MagazineGround,
+		Tags                = base:magazine,
+		OnCreate			= SpecialLootSpawns.OnCreateCatalog,
+	}
+
 	item LouisvilleBruiserCatalog
 	{
 		DisplayCategory     = Literature,
@@ -399,6 +441,34 @@ module Base
 		OnCreate			= SpecialLootSpawns.OnCreateCatalog,
 	}
 
+	item OlympiaDepartmentStoreCatalog1
+	{
+		DisplayCategory     = Literature,
+		ItemType            = base:literature,
+		Weight              = 0.5,
+		Icon                = Magazine,
+		BoredomChange       = -10,
+		StressChange        = -10,
+		StaticModel         = Magazine,
+		WorldStaticModel    = MagazineGround,
+		Tags                = base:magazine,
+		OnCreate			= SpecialLootSpawns.OnCreateCatalog,
+	}
+
+	item OlympiaDepartmentStoreCatalog2
+	{
+		DisplayCategory     = Literature,
+		ItemType            = base:literature,
+		Weight              = 0.5,
+		Icon                = Magazine,
+		BoredomChange       = -10,
+		StressChange        = -10,
+		StaticModel         = Magazine,
+		WorldStaticModel    = MagazineGround,
+		Tags                = base:magazine,
+		OnCreate			= SpecialLootSpawns.OnCreateCatalog,
+	}
+
 	item OptimaEyesCatalog1
 	{
 		DisplayCategory     = Literature,
@@ -414,6 +484,20 @@ module Base
 	}
 
 	item OptimaEyesCatalog2
+	{
+		DisplayCategory     = Literature,
+		ItemType            = base:literature,
+		Weight              = 0.5,
+		Icon                = Magazine,
+		BoredomChange       = -10,
+		StressChange        = -10,
+		StaticModel         = Magazine,
+		WorldStaticModel    = MagazineGround,
+		Tags                = base:magazine,
+		OnCreate			= SpecialLootSpawns.OnCreateCatalog,
+	}
+
+	item PalettePopArtSuppliesCatalog1
 	{
 		DisplayCategory     = Literature,
 		ItemType            = base:literature,
@@ -456,6 +540,20 @@ module Base
 	}
 
 	item PurrfectBarknerPetSuppliesCatalog2
+	{
+		DisplayCategory     = Literature,
+		ItemType            = base:literature,
+		Weight              = 0.5,
+		Icon                = Magazine,
+		BoredomChange       = -10,
+		StressChange        = -10,
+		StaticModel         = Magazine,
+		WorldStaticModel    = MagazineGround,
+		Tags                = base:magazine,
+		OnCreate			= SpecialLootSpawns.OnCreateCatalog,
+	}
+
+	item ReindeerGamesCatalog1
 	{
 		DisplayCategory     = Literature,
 		ItemType            = base:literature,

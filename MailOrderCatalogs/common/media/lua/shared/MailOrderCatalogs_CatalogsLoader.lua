@@ -8,6 +8,8 @@ local function registerCatalogs()
     registrar.registerWebsite(site)
     local site = require("catalogs/cdc_hazmat_gov")
     registrar.registerWebsite(site)
+    local site = require("catalogs/catalog_com")
+    registrar.registerWebsite(site)
     local site = require("catalogs/theholykatana_com")
     local catalog = "Base.TheHolyKatanaCatalog"
     registrar.registerWebsite(site, catalog)
@@ -41,6 +43,8 @@ local function registerCatalogs()
     local catalog = "Base.AmericanTireCatalog3"
     registrar.registerWebsite(site, catalog)
 
+    -- Andrei & Son Hand-Crafted Wallets
+
     -- Army Surplus Store Catalogs
     -- surplus stores wouldn't deliver goods
 
@@ -68,6 +72,8 @@ local function registerCatalogs()
 
     -- Barg-N-Clothes Catalogs
 
+    -- Barrel o' Gun
+
     -- BBBQ Catalogs
 
     -- Bernard's Book Emporium Catalogs
@@ -80,6 +86,10 @@ local function registerCatalogs()
     local site = require("catalogs/bitemecostumesnmore_com")
     local catalog = "Base.BiteMeCostumesAndMoreCatalog1"
     registrar.registerWebsite(site, catalog)
+
+    -- Blair's Potted Paradise
+
+    -- Blinov's
 
     -- Book Naked Catalogs
     local site = require("catalogs/booknaked_firstaid_com")
@@ -95,12 +105,19 @@ local function registerCatalogs()
     -- Brooks Public Library of Louisville Catalogs
     -- doesn't sell stuff
 
+    -- Bruno's Used Cars
+
     -- Cally's Gifts Catalogs
+    local site = require("catalogs/callysgifts_celebrations_com")
+    local catalog = "Base.CallysGiftsCatalog1"
+    registrar.registerWebsite(site, catalog)
 
     -- Car Fix-Ation Catalogs
     local site = require("catalogs/carfixation_window_com")
     local catalog = "Base.CarFixationCatalog1"
     registrar.registerWebsite(site, catalog)
+
+    -- Circuital Healing Computer Repair
 
     -- Dressed to the 90s Catalogs
     local site = require("catalogs/dressedtothe90s_shellsuits_com")
@@ -154,11 +171,23 @@ local function registerCatalogs()
     local site = require("catalogs/gigamart_school_com")
     local catalog = "Base.GigaMartCatalog1"
     registrar.registerWebsite(site, catalog)
+    local site = require("catalogs/gigamart_festivetreats_com")
+    local catalog = "Base.GigaMartCatalog2"
+    registrar.registerWebsite(site, catalog)
+    local site = require("catalogs/gigamart_beverages_com")
+    local catalog = "Base.GigaMartCatalog3"
+    registrar.registerWebsite(site, catalog)
 
     -- Go Flash Catalogs
     -- photography, probably not
 
+    -- Grow Haven
+
     -- Hit Vids! Catalogs
+
+    -- Hobbs & Perkins Hardware
+
+    -- Home Truth Furniture
 
     -- Hugo Plush Catalogs
 
@@ -175,12 +204,18 @@ local function registerCatalogs()
     -- Lenny's Car Repair Catalogs
     -- doesn't sell stuff
 
+    -- Let There Be Light
+
     -- Lola Limon Catalogs
 
     -- Louisville Bruiser Catalogs
     local site = require("catalogs/louisvillebruiser_com")
     local catalog = "Base.LouisvilleBruiserCatalog"
     registrar.registerWebsite(site, catalog)
+
+    -- Love Duet Bride & Groom Boutique
+
+    -- Mad Dan's Den
 
     -- Maps Unlimited Catalogs
     -- map store, probably not
@@ -208,7 +243,16 @@ local function registerCatalogs()
     -- Noteworthy Catalogs
 
     -- Olympia Department Store Catalogs
-
+    local site = require("catalogs/olympia_sweaters_com")
+    local catalog = "Base.OlympiaDepartmentStoreCatalog1"
+    registrar.registerWebsite(site, catalog)
+    local site = require("catalogs/olympia_cook_com")
+    local catalog = "Base.OlympiaDepartmentStoreCatalog2"
+    registrar.registerWebsite(site, catalog)
+    local site = require("catalogs/olympia_utensils_com")
+    local catalog = "Base.OlympiaDepartmentStoreCatalog3"
+    registrar.registerWebsite(site, catalog)
+    
     -- Optima Eyes Catalogs
     local site = require("catalogs/optimaeyes_prescription_com")
     local catalog = "Base.OptimaEyesCatalog1"
@@ -217,7 +261,10 @@ local function registerCatalogs()
     local catalog = "Base.OptimaEyesCatalog2"
     registrar.registerWebsite(site, catalog)
 
-    -- Palette Pop Art Supplies Catalogs
+    -- Palette Pop! Art Supplies Catalogs
+    local site = require("catalogs/palettepop_beginner_com")
+    local catalog = "Base.PalettePopArtSuppliesCatalog1"
+    registrar.registerWebsite(site, catalog)
 
     -- Perfick Potato Co. Catalogs
     -- potato factory
@@ -239,11 +286,15 @@ local function registerCatalogs()
     local catalog = "Base.PurrfectBarknerPetSuppliesCatalog2"
     registrar.registerWebsite(site, catalog)
 
-    -- Seat Yourself Furniture Catalogs
-
-    -- Scenic Mile Car Dealership Catalogs
+    -- Reindeer Games Catalogs
+    local site = require("catalogs/reindeergames_com")
+    local catalog = "Base.ReindeerGamesCatalog1"
+    registrar.registerWebsite(site, catalog)
 
     -- Sammie's Catalogs
+    
+    -- Sanguine Spirits
+    -- whiskey factory
 
     -- Sasha Sashay Catalogs
 
@@ -251,6 +302,12 @@ local function registerCatalogs()
     local site = require("catalogs/saucy_intimates_com")
     local catalog = "Base.SaucyCatalog1"
     registrar.registerWebsite(site, catalog)
+
+    -- "Seams" Possible
+
+    -- Seat Yourself Furniture Catalogs
+
+    -- Scenic Mile Car Dealership Catalogs
 
     -- Sheba Jewellers Catalogs
 
@@ -288,7 +345,7 @@ local function registerCatalogs()
     local catalog = "Base.Time4SportCatalog1"
     registrar.registerWebsite(site, catalog)
 
-    -- Toyz Catalogs
+    -- Toyz Toyz Toyz Catalogs
 
     -- Thumbs of Green Catalogs
     local site = require("catalogs/thumbsofgreen_beginner_com")

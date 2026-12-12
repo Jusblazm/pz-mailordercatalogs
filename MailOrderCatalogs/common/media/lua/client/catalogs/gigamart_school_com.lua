@@ -41,12 +41,12 @@ return {
         },
         {
             name = "Base.PencilSpiffo",
-            price = 3,
+            price = 5,
             description = getText("UI_MailOrderCatalogs_ItemDescription_PencilSpiffo"),
         },
         {
             name = "Base.PenSpiffo",
-            price = 3,
+            price = 5,
             description = getText("UI_MailOrderCatalogs_ItemDescription_PenSpiffo"),
         },
         {
